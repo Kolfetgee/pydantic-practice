@@ -14,7 +14,6 @@ from files.task_3.const import DEALS_DATA
 def main() -> None:
     # Task 1: Settings
     settings = Settings()
-    print("DB URL:", settings.db_url)
 
     # Task 2: validate_call
     test_validate_call()
@@ -51,4 +50,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

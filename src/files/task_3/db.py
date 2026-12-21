@@ -10,13 +10,9 @@ class FakeDBConnection:
         self._store = store
 
     def __enter__(self) -> DealsStore:
-        print('DB URL:', self._settings.db_url)
         print('DB connected')
         return self._store
 
     def __exit__(self, exc_type, exc, tb) -> bool:
-        print('DB URL:', self._settings.db_url)
         print('DB disconnected')
         return False
-
-
